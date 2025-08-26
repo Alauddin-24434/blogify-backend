@@ -1,7 +1,7 @@
 
 # Blogify API (Backend)
 
-This is the backend for the Blogify application, built with Node.js, Express, and MongoDB. It provides the RESTful API endpoints for managing blog posts.
+This is the backend for the Blogify application, built with Node.js, Express, and Mongoose. It provides the RESTful API endpoints for managing blog posts.
 
 ## 🚀 Getting Started
 
