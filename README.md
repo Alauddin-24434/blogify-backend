@@ -1,4 +1,4 @@
-````markdown
+
 # Blogify API (Backend)
 
 This is the backend for the Blogify application, built with Node.js, Express, and MongoDB. It provides the RESTful API endpoints for managing blog posts.
@@ -16,7 +16,7 @@ Make sure you have the following installed:
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/Alauddin-24434/blogify-backend.git](https://github.com/Alauddin-24434/blogify-backend.git)
+    git clone https://github.com/Alauddin-24434/blogify-backend.git
     cd blogify-backend
     ```
 
